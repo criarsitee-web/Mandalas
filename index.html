@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mandala's Restaurante, Costelaria e Pizzaria | Guaibim - BA</title>
+<meta name="description" content="Costelaria, pizzas e pratos da casa na Praia de Guaibim, Valença - BA. Veja o cardápio, peça pelo WhatsApp e saiba como chegar.">
+<meta name="theme-color" content="#1a0e11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mandala's Restaurante, Costelaria e Pizzaria">
+<meta property="og:description" content="Costelaria, pizzas e pratos da casa na Praia de Guaibim, Valença - BA. Cardápio, pedidos e localização.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://restaurantemandalas.lovable.app/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231e0d11'/%3E%3Ccircle cx='32' cy='32' r='18' fill='%23fff6e6'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%231e0d11'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Mandala's Restaurante, Costelaria e Pizzaria","servesCuisine":["Costelaria","Pizza"],"telephone":"+55 71 99237-6620","address":{"@type":"PostalAddress","streetAddress":"Av. João Climáco Teixeira, s/n, Praia de Guaibim","addressLocality":"Valença","addressRegion":"BA","postalCode":"45400-000","addressCountry":"BR"},"url":"https://restaurantemandalas.lovable.app/","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"22:00"}]}
+</script>
+<style>
+:root{
+  --bg:#1a0e11;
+  --bg-2:#24272a;
+  --wine:#2a0f15;
+  --crimson:#b3122b;
+  --crimson-2:#d21a38;
+  --cream:#fff6e6;
+  --cream-dim:#e9dcc6;
+  --muted:#b9aeb0;
+  --line:rgba(255,246,230,.16);
+  --glass:rgba(255,246,230,.06);
+  --radius:18px;
+  --serif:"Playfair Display","Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  min-height:100vh;min-height:100dvh;
+  font-family:var(--sans);color:var(--cream);
+  background:
+    radial-gradient(900px 500px at 85% -10%,rgba(179,18,43,.35),transparent 60%),
+    radial-gradient(700px 500px at -10% 40%,rgba(179,18,43,.18),transparent 60%),
+    linear-gradient(180deg,var(--bg-2) 0%,var(--bg) 55%,#12090b 100%);
+  background-attachment:fixed;
+  display:flex;justify-content:center;
+  padding:max(28px,env(safe-area-inset-top)) 18px max(28px,env(safe-area-inset-bottom));
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{width:100%;max-width:460px;display:flex;flex-direction:column;align-items:center}
+
+/* Logo */
+.logo{
+  position:relative;width:148px;height:148px;border-radius:50%;
+  border:1px solid rgba(255,246,230,.35);
+  padding:5px;margin-top:6px;
+  box-shadow:0 0 0 6px rgba(255,246,230,.05),0 18px 50px rgba(0,0,0,.55),0 0 60px rgba(179,18,43,.28);
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;
+  animation:rise .9s cubic-bezier(.2,.8,.2,1) both;
+}
+.logo:hover,.logo:focus-visible{transform:scale(1.04);box-shadow:0 0 0 8px rgba(255,246,230,.07),0 22px 60px rgba(0,0,0,.6),0 0 80px rgba(210,26,56,.4)}
+.logo svg{width:100%;height:100%;display:block;border-radius:50%}
+.logo .spin{transform-origin:100px 100px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+h1{
+  font-family:var(--serif);font-weight:700;font-size:1.85rem;line-height:1.1;
+  text-align:center;margin-top:22px;letter-spacing:.01em;
+  animation:rise .9s .08s cubic-bezier(.2,.8,.2,1) both;
+}
+.tag{
+  margin-top:8px;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--cream-dim);text-align:center;
+  animation:rise .9s .14s cubic-bezier(.2,.8,.2,1) both;
+}
+.loc{
+  margin-top:12px;display:inline-flex;align-items:center;gap:6px;
+  font-size:.85rem;color:var(--muted);
+  animation:rise .9s .2s cubic-bezier(.2,.8,.2,1) both;
+}
+.status{
+  margin-top:14px;display:inline-flex;align-items:center;gap:8px;
+  font-size:.78rem;font-weight:600;padding:6px 12px;border-radius:999px;
+  background:var(--glass);border:1px solid var(--line);
+  animation:rise .9s .26s cubic-bezier(.2,.8,.2,1) both;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:#7a7a7a}
+.status.open .dot{background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:pulse 2s infinite}
+.status.closed .dot{background:var(--crimson-2)}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+
+/* Buttons */
+.links{width:100%;margin-top:26px;display:flex;flex-direction:column;gap:12px}
+.btn{
+  position:relative;display:flex;align-items:center;gap:14px;
+  width:100%;min-height:62px;padding:12px 16px;border-radius:var(--radius);
+  text-decoration:none;color:var(--cream);font-family:var(--sans);
+  background:var(--glass);border:1px solid var(--line);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  transition:transform .2s ease,background .25s,border-color .25s,box-shadow .25s;
+  animation:rise .8s cubic-bezier(.2,.8,.2,1) both;
+}
+.btn:nth-child(1){animation-delay:.3s}.btn:nth-child(2){animation-delay:.36s}
+.btn:nth-child(3){animation-delay:.42s}.btn:nth-child(4){animation-delay:.48s}
+.btn:nth-child(5){animation-delay:.54s}
+.btn:hover{transform:translateY(-2px);background:rgba(255,246,230,.11);border-color:rgba(255,246,230,.4)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,.copy:focus-visible,.logo:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+.ico{
+  flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(255,246,230,.1);
+}
+.ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ico svg.fill{fill:currentColor;stroke:none}
+.txt{display:flex;flex-direction:column;min-width:0;flex:1}
+.txt b{font-size:1rem;font-weight:700;line-height:1.2}
+.txt small{font-size:.78rem;opacity:.8;margin-top:2px;line-height:1.3}
+.arrow{flex:none;width:18px;height:18px;opacity:.55;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s,opacity .2s}
+.btn:hover .arrow{transform:translateX(3px);opacity:1}
+
+.btn.primary{
+  background:linear-gradient(135deg,var(--cream),#f2e2c4);color:#2a0f15;border-color:transparent;
+  min-height:72px;box-shadow:0 10px 30px rgba(0,0,0,.4),0 0 0 1px rgba(255,246,230,.4) inset;
+}
+.btn.primary:hover{background:linear-gradient(135deg,#fffaf0,#f6e8cc);box-shadow:0 14px 36px rgba(0,0,0,.5)}
+.btn.primary .ico{background:rgba(179,18,43,.14);color:var(--crimson)}
+.btn.primary .txt b{font-size:1.08rem}
+.btn.primary .txt small{opacity:.75}
+.btn.wa{background:linear-gradient(135deg,var(--crimson),#8f0e22);border-color:rgba(255,255,255,.12);box-shadow:0 10px 28px rgba(179,18,43,.35)}
+.btn.wa:hover{background:linear-gradient(135deg,var(--crimson-2),#a0102a)}
+.btn.wa .ico{background:rgba(255,255,255,.16)}
+
+/* Copy */
+.copy{
+  margin-top:12px;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;
+  min-height:48px;border-radius:14px;border:1px dashed rgba(255,246,230,.35);
+  background:transparent;color:var(--cream-dim);font:600 .88rem var(--sans);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+  animation:rise .8s .6s cubic-bezier(.2,.8,.2,1) both;
+}
+.copy:hover{background:var(--glass);color:var(--cream)}
+.copy svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.copy.done{border-style:solid;border-color:#3ddc84;color:#3ddc84}
+
+/* Hours */
+.hours{
+  width:100%;margin-top:22px;padding:18px 18px 14px;border-radius:var(--radius);
+  background:var(--glass);border:1px solid var(--line);
+  animation:rise .8s .66s cubic-bezier(.2,.8,.2,1) both;
+}
+.hours h2{
+  font-family:var(--serif);font-size:1.15rem;font-weight:700;display:flex;align-items:center;gap:8px;margin-bottom:10px;
+}
+.hours h2 svg{width:18px;height:18px;fill:none;stroke:var(--cream-dim);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;font-size:.92rem;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row span:last-child{font-weight:600}
+.row.off span:last-child{color:var(--crimson-2)}
+.row.today{color:var(--cream)}
+.row.today span:first-child::after{content:"hoje";margin-left:8px;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;background:var(--cream);color:#2a0f15;padding:2px 7px;border-radius:999px;font-weight:700}
+
+footer{margin-top:26px;text-align:center;font-size:.76rem;color:var(--muted);line-height:1.6}
+footer .addr{color:var(--cream-dim)}
+.orn{display:block;margin:0 auto 10px;width:34px;height:34px;opacity:.7}
+
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (min-width:480px){body{padding-top:48px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- Logo (recriada em SVG a partir da marca; para usar o arquivo oficial, troque o <svg> por <img src="logo.png" alt="Mandala's">) -->
+  <div class="logo" role="img" aria-label="Logotipo do Mandala's Restaurante" tabindex="0">
+    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <radialGradient id="g1" cx="50%" cy="50%" r="60%">
+          <stop offset="0" stop-color="#2a1115"/><stop offset=".7" stop-color="#1e0d11"/><stop offset="1" stop-color="#160a0d"/>
+        </radialGradient>
+        <radialGradient id="r1" cx="12%" cy="30%" r="45%"><stop offset="0" stop-color="#c4122d" stop-opacity=".95"/><stop offset="1" stop-color="#c4122d" stop-opacity="0"/></radialGradient>
+        <radialGradient id="r2" cx="92%" cy="75%" r="45%"><stop offset="0" stop-color="#c4122d" stop-opacity=".9"/><stop offset="1" stop-color="#c4122d" stop-opacity="0"/></radialGradient>
+        <path id="petal" d="M100 74 C106 84 106 94 100 104 C94 94 94 84 100 74Z"/>
+      </defs>
+      <circle cx="100" cy="100" r="100" fill="url(#g1)"/>
+      <circle cx="100" cy="100" r="100" fill="url(#r1)"/>
+      <circle cx="100" cy="100" r="100" fill="url(#r2)"/>
+      <g class="spin">
+        <circle cx="100" cy="100" r="53" fill="none" stroke="#fff6e6" stroke-width="7" stroke-dasharray="5.2 2.2" opacity=".95"/>
+        <circle cx="100" cy="100" r="53" fill="none" stroke="#1e0d11" stroke-width="2" stroke-dasharray="1 6.4"/>
+        <circle cx="100" cy="100" r="46" fill="none" stroke="#fff6e6" stroke-width="3.2" stroke-dasharray="3.4 2"/>
+        <circle cx="100" cy="100" r="40" fill="none" stroke="#fff6e6" stroke-width="2.4" stroke-dasharray="2.6 1.8" opacity=".9"/>
+      </g>
+      <circle cx="100" cy="100" r="36" fill="#fff6e6"/>
+      <g fill="#241014">
+        <use href="#petal"/>
+        <use href="#petal" transform="rotate(30 100 100)"/><use href="#petal" transform="rotate(60 100 100)"/>
+        <use href="#petal" transform="rotate(90 100 100)"/><use href="#petal" transform="rotate(120 100 100)"/>
+        <use href="#petal" transform="rotate(150 100 100)"/><use href="#petal" transform="rotate(180 100 100)"/>
+        <use href="#petal" transform="rotate(210 100 100)"/><use href="#petal" transform="rotate(240 100 100)"/>
+        <use href="#petal" transform="rotate(270 100 100)"/><use href="#petal" transform="rotate(300 100 100)"/>
+        <use href="#petal" transform="rotate(330 100 100)"/>
+      </g>
+      <circle cx="100" cy="100" r="14" fill="none" stroke="#241014" stroke-width="1" stroke-dasharray="1.5 3.2" opacity=".7"/>
+    </svg>
+  </div>
+
+  <h1>Mandala's</h1>
+  <p class="tag">Restaurante · Costelaria · Pizzaria</p>
+  <p class="loc">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+    Praia de Guaibim · Valença, BA
+  </p>
+  <div class="status" id="status" aria-live="polite"><span class="dot"></span><span id="statusText">Confira nosso horário</span></div>
+
+  <nav class="links" aria-label="Links do Mandala's">
+
+    <a class="btn primary" href="https://restaurantemandalas.lovable.app/?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAdGRleAWTqExleHRuA2FlbQIxMQBwZG9mAmZkaWQWUUY4Cjb_YXz9k0v-uB2nJ7INLpjfwXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp6twJeLjTW0fyAuYpqU7s9L4jEOEc7v7jlX1NYnO-FL4Aj2AzJnSCCZLWGLB_aem_wS-bb_Jyb0SKXhJUgkI2fg&amp;utm_id=97760_v0_s00_e0_tv3" target="_blank" rel="noopener noreferrer">
+      <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5V21.5"/><path d="M9 8h7M9 12h5"/></svg></span>
+      <span class="txt"><b>Ver Cardápio Completo</b><small>Costelaria, pizzas e pratos da casa</small></span>
+      <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+
+    <a class="btn wa" id="waBtn" href="https://wa.me/5571992376620?text=Ol%C3%A1%21%20Gostaria%20de%20fazer%20um%20pedido%20no%20Mandala%27s%20Restaurante." target="_blank" rel="noopener noreferrer">
+      <span class="ico"><svg class="fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.15L2 22l4.97-1.6A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 14.98l-.3-.18-2.95.95.96-2.88-.2-.31A8.1 8.1 0 0 1 12.04 3.8zM8.6 7.6c-.2 0-.5.07-.75.35-.25.28-.98.95-.98 2.33s1 2.7 1.14 2.88c.14.19 1.95 3.1 4.8 4.2 2.37.93 2.85.75 3.37.7.52-.05 1.67-.68 1.9-1.34.24-.66.24-1.22.17-1.34-.07-.12-.26-.19-.54-.33-.28-.14-1.67-.82-1.93-.92-.26-.1-.45-.14-.64.14-.19.28-.73.92-.9 1.1-.16.2-.33.21-.6.07-.29-.14-1.2-.44-2.28-1.4-.84-.75-1.4-1.67-1.57-1.95-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.16.19-.28.28-.47.1-.19.05-.35-.02-.5-.07-.14-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49z"/></svg></span>
+      <span class="txt"><b>Pedir no WhatsApp</b><small>(71) 99237-6620</small></span>
+      <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+
+    <a class="btn" href="https://www.instagram.com/restaurantemandalaschefgrace?hvrq=Y2t0aGs0cTlpd253" target="_blank" rel="noopener noreferrer">
+      <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></span>
+      <span class="txt"><b>Instagram do Restaurante</b><small>@restaurantemandalaschefgrace</small></span>
+      <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+
+    <a class="btn" href="https://www.instagram.com/chef_gracetrankels?gwpx=bzFxb2dlMDU1bmc0" target="_blank" rel="noopener noreferrer">
+      <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 13.5V19h10v-5.5"/><path d="M7 13.5a3.5 3.5 0 0 1-.6-6.9 4 4 0 0 1 7.2-1.3 3.7 3.7 0 0 1 4 4.6 3.5 3.5 0 0 1-1.6 3.6"/><path d="M7 16.5h10"/></svg></span>
+      <span class="txt"><b>Instagram da Chef Grace Trankels</b><small>@chef_gracetrankels</small></span>
+      <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Mandala%27s+Restaurante,+Costelaria+e+Pizzaria+Guaibim+Valenca+BA" target="_blank" rel="noopener noreferrer">
+      <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+      <span class="txt"><b>Como Chegar (Guaibim - BA)</b><small>Av. João Climáco Teixeira, s/n</small></span>
+      <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+  </nav>
+
+  <button class="copy" id="copyBtn" type="button" aria-live="polite">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+    <span id="copyLabel">Copiar WhatsApp · 71 99237-6620</span>
+  </button>
+
+  <section class="hours" aria-labelledby="hTitle">
+    <h2 id="hTitle">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      Funcionamento
+    </h2>
+    <div class="row off" data-d="1"><span>Segunda</span><span>Fechado</span></div>
+    <div class="row" data-d="2"><span>Terça</span><span>12h às 22h</span></div>
+    <div class="row" data-d="3"><span>Quarta</span><span>12h às 22h</span></div>
+    <div class="row" data-d="4"><span>Quinta</span><span>12h às 22h</span></div>
+    <div class="row" data-d="5"><span>Sexta</span><span>12h às 22h</span></div>
+    <div class="row" data-d="6"><span>Sábado</span><span>12h às 22h</span></div>
+    <div class="row" data-d="0"><span>Domingo</span><span>12h às 22h</span></div>
+  </section>
+
+  <footer>
+    <svg class="orn" viewBox="0 0 24 24" fill="none" stroke="#fff6e6" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="#fff6e6"/></svg>
+    <div class="addr">Av. João Climáco Teixeira, s/n<br>Praia de Guaibim, Valença - BA, 45400-000</div>
+    <div>Terça a Domingo · 12h às 22h</div>
+    <div>© <span id="yr">2026</span> Mandala's Restaurante, Costelaria e Pizzaria</div>
+  </footer>
+</main>
+
+<script>
+(function(){
+  // Horário de funcionamento (fuso de Salvador/BA)
+  var d, day, mins;
+  try{
+    var parts = new Intl.DateTimeFormat('en-US',{timeZone:'America/Bahia',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var map = {}; parts.forEach(function(p){map[p.type]=p.value});
+    day = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[map.weekday];
+    mins = (parseInt(map.hour,10)%24)*60 + parseInt(map.minute,10);
+  }catch(e){ d=new Date(); day=d.getDay(); mins=d.getHours()*60+d.getMinutes(); }
+
+  var row = document.querySelector('.row[data-d="'+day+'"]');
+  if(row) row.classList.add('today');
+
+  var st = document.getElementById('status'), tx = document.getElementById('statusText');
+  var isOpen = day!==1 && mins>=720 && mins<1320;
+  st.classList.add(isOpen?'open':'closed');
+  if(isOpen){ tx.textContent = 'Aberto agora · até 22h'; }
+  else if(day===1){ tx.textContent = 'Fechado hoje · abrimos amanhã às 12h'; }
+  else if(mins<720){ tx.textContent = 'Fechado · abrimos hoje às 12h'; }
+  else { tx.textContent = (day===0?'Fechado · abrimos terça às 12h':'Fechado · abrimos amanhã às 12h'); if(day===0){tx.textContent='Fechado · abrimos terça às 12h';} }
+
+  // Copiar WhatsApp
+  var btn = document.getElementById('copyBtn'), lbl = document.getElementById('copyLabel');
+  var original = lbl.textContent, number = '71 99237-6620', timer;
+  function done(){
+    btn.classList.add('done'); lbl.textContent = 'Copiado!';
+    clearTimeout(timer);
+    timer = setTimeout(function(){ btn.classList.remove('done'); lbl.textContent = original; }, 2200);
+  }
+  function fallback(){
+    var t = document.createElement('textarea');
+    t.value = number; t.setAttribute('readonly',''); t.style.position='fixed'; t.style.opacity='0';
+    document.body.appendChild(t); t.select();
+    try{ document.execCommand('copy'); done(); }catch(e){ lbl.textContent = number; }
+    document.body.removeChild(t);
+  }
+  btn.addEventListener('click', function(){
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(number).then(done, fallback);
+    } else { fallback(); }
+  });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
